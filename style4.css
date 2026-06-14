@@ -1,0 +1,185 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#3b4b54;
+    color:white;
+    padding:30px;
+}
+
+/* Hero Section */
+
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)),
+    url("images/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    border-radius:20px;
+    min-height:600px;
+    padding:40px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero-content{
+    margin-top:250px;
+}
+
+.hero-content h1{
+    font-size:80px;
+}
+
+.hero-text{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+.hero-text p{
+    font-size:28px;
+}
+
+.hero-text span{
+    align-self:flex-end;
+}
+
+
+/* Services */
+
+.services{
+    background:#1f2328;
+    border-radius:20px;
+    padding:40px;
+    margin-top:40px;
+}
+
+.services h2{
+    font-size:50px;
+    margin-bottom:30px;
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h3{
+    font-size:35px;
+    margin-top:15px;
+}
+
+.card h4{
+    margin-top:10px;
+}
+
+.card p{
+    margin-top:10px;
+    color:#bfbfbf;
+}
+
+
+/* House Plan */
+
+.house-plan{
+    background:#1f2328;
+    border-radius:20px;
+    padding:40px;
+    margin-top:40px;
+
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.plan-text{
+    flex:1;
+}
+
+.plan-text h2{
+    font-size:50px;
+}
+
+.plan-text p{
+    margin:20px 0;
+}
+
+.plan-text ul{
+    list-style:none;
+}
+
+.plan-text li{
+    display:flex;
+    justify-content:space-between;
+
+    border-bottom:1px solid gray;
+    padding:12px 0;
+}
+
+.plan-image{
+    flex:1;
+}
+
+.plan-image img{
+    width:100%;
+    border-radius:10px;
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav,
+    .hero-text,
+    .house-plan{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:20px;
+    }
+
+    .hero-content h1{
+        font-size:50px;
+    }
+
+    .service-container{
+        grid-template-columns:1fr;
+    }
+}
